@@ -1,0 +1,4 @@
+Ari Hamburgueria Delivery
+
+Pacote completo do código-fonte seguro do projeto.
+Arquivos .env, segredos, dependências instaladas e artefatos internos foram omitidos.
